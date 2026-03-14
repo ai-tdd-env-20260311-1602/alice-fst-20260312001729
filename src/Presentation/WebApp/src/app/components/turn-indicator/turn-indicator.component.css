@@ -1,0 +1,30 @@
+.turn-indicator {
+  padding: 16px 24px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.turn-indicator.red {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.turn-indicator.yellow {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.turn-text {
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .turn-indicator {
+    padding: 12px 16px;
+    font-size: 1rem;
+  }
+}
