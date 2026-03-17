@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Form with Submit Button</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <form class="main-form" id="mainForm">
+            <h1>Main Form</h1>
+            
+            <div class="form-group">
+                <label for="textInput">Text Input:</label>
+                <input type="text" id="textInput" name="textInput" placeholder="Enter some text">
+            </div>
+            
+            <button 
+                type="submit" 
+                id="submitBtn" 
+                class="submit-button"
+                aria-describedby="submitTooltip"
+                data-tooltip="submit-tooltip"
+            >
+                Submit
+            </button>
+            
+            <div 
+                id="submitTooltip" 
+                class="tooltip" 
+                role="tooltip"
+                aria-hidden="true"
+            >
+                Click to submit your changes
+            </div>
+        </form>
+    </div>
+    
+    <script src="tooltip.js"></script>
+</body>
+</html>
